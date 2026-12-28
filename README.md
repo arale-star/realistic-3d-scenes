@@ -32,3 +32,7 @@ Ask Claude something like:
 ## Credit
 
 The list of 12 techniques comes from a [Threads video by @dhanyindraswara](https://www.threads.com/@dhanyindraswara/post/DhdMgSCgZ03). The implementation notes, workflow and performance advice were added for this skill.
+
+## License
+
+[MIT](LICENSE)
